@@ -1,0 +1,6 @@
+{
+  "name": "ReliefSync AI",
+  "description": "Emergency relief logistics and supply chain intelligence command center with transparent priority scoring, stock reservation locks, and offline anti-leakage proof-of-handover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
